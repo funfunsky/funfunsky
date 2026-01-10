@@ -1,16 +1,26 @@
-## Hi there 👋
+# funfunsky
 
-<!--
-**funfunsky/funfunsky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 学生
+- ネットワーク・自宅サーバー・セキュリティ・VRChat に興味あり
 
-Here are some ideas to get you started:
+## Skills
+- Language: C / Python / Bash
+- Network: TCP/IP / VLAN / VPN / ルーティング基礎
+- Server: Linux サーバー運用 / 自宅NAS / リバースプロキシ
+- Hardware: Raspberry Pi pico,zero,1,4 / i7 12700,rx7900xt / quest3
+- OS: linux / ubuntu / Windows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- 自宅LAN・Wi-Fi構成の最適化
+- blender
+- unity
+- VRChat
+
+## Projects
+- home-network-lab  
+  自宅ネットワーク構成・ルーター設定の検証メモ
+- home-server  
+  NAS・Webサーバー・監視の構築記録
+- vrchat-tech-notes  
+  VRChat 技術系の設定・検証メモ
