@@ -9,7 +9,7 @@
 - Network: TCP/IP / VLAN / VPN / ルーティング基礎
 - Server: Linux サーバー運用 / 自宅NAS / リバースプロキシ
 - Hardware: Raspberry Pi pico,zero,1,4 / i7 12700,rx7900xt / quest3
-- OS: linux / ubuntu / Windows
+- OS: linux / Windows
 
 ## Interests
 - 自宅LAN・Wi-Fi構成の最適化
