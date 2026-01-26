@@ -7,7 +7,7 @@
 ## Skills
 - Language: C / Python / Bash
 - Network: TCP/IP / VLAN / VPN / ルーティング基礎
-- Server: Linux サーバー運用 / 自宅NAS / リバースプロキシ
+- Server: Linux サーバー運用 / proxmox / リバースプロキシ
 - Hardware: Raspberry Pi pico,zero,1,4 / i7 12700,rx7900xt / quest3
 - OS: linux / Windows
 
